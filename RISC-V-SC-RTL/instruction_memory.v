@@ -27,6 +27,10 @@ output [31:0] instr
 
 reg [31:0] memory[1023:0];
 
+initial begin
+    $readmemh("program.mem", memory);
+end
+
 assign instr = memory[PC[11:2]];
 
 endmodule
