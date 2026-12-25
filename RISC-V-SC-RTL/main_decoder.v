@@ -80,14 +80,25 @@ always @(*)
         end
         
         7'b1101111: begin
-            branch = 0;
+            branch = 1'b0;
             ResultSrc = 2'b10;
-            MemWrite = 0;
+            MemWrite = 1'b0;
             ALUSrc = 1'bx;
             ImmSrc = 2'b11;
             RegWrite = 1'b1;
             alu_op = 2'bxx;
             PCSrc = 1'b1;
+        end
+        
+        7'b0010011: begin
+            branch = 1'b0;
+            ResultSrc = 2'b00;
+            MemWrite = 1'b0;
+            ALUSrc = 1'b1;
+            ImmSrc = 2'b00;
+            RegWrite = 1'b1;
+            alu_op = 2'b11;
+            PCSrc = 1'b0;
         end
         
         default: begin
