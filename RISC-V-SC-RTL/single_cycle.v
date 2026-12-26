@@ -34,7 +34,6 @@ wire [31:0] PC;
 wire [31:0] PCNext;
 wire [31:0] PCPlus4;
 wire [31:0] PCTarget;
-wire [31:0] src_a;
 wire [31:0] src_b;
 wire [31:0] RD1;
 wire [31:0] RD2;
