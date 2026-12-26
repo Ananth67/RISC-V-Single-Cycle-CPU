@@ -40,7 +40,7 @@ always @(*)
             ResultSrc = 2'b00;
             MemWrite = 1'b0;
             ALUSrc = 1'b0;
-            ImmSrc = 2'bxx;
+            ImmSrc = 2'b00;
             RegWrite = 1'b1;
             alu_op = 2'b10;
             PCSrc = 1'b0;
@@ -59,7 +59,7 @@ always @(*)
         
         7'b0100011: begin
             branch = 1'b0;
-            ResultSrc = 2'bxx;
+            ResultSrc = 2'b00;
             MemWrite = 1'b1;
             ALUSrc = 1'b1;
             ImmSrc = 2'b01;
@@ -70,7 +70,7 @@ always @(*)
         
         7'b1100011: begin
             branch = 1'b1;
-            ResultSrc = 2'bxx;
+            ResultSrc = 2'b00;
             MemWrite = 1'b0;
             ALUSrc = 1'b0;
             ImmSrc = 2'b10;
@@ -83,10 +83,10 @@ always @(*)
             branch = 1'b0;
             ResultSrc = 2'b10;
             MemWrite = 1'b0;
-            ALUSrc = 1'bx;
+            ALUSrc = 1'b0;
             ImmSrc = 2'b11;
             RegWrite = 1'b1;
-            alu_op = 2'bxx;
+            alu_op = 2'b00;
             PCSrc = 1'b1;
         end
         
