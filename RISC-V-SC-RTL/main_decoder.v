@@ -51,7 +51,7 @@ always @(*)
             ResultSrc = 2'b01;
             MemWrite = 1'b0;
             ALUSrc = 1'b1;
-            ImmSrc = 1'b00;
+            ImmSrc = 2'b00;
             RegWrite = 1'b1;
             alu_op = 2'b00;
             PCSrc = 1'b0;
