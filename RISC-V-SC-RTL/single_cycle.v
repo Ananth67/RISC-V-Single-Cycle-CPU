@@ -22,7 +22,11 @@
 
 module single_cycle(
 input clk,
-input reset
+input reset,
+output wire [31:0] PC_out,
+output wire [31:0] alu_result_out,
+output wire [31:0] write_data_out,
+output wire        MemWrite_out
 );
 
 wire [31:0] instr;
@@ -125,6 +129,11 @@ assign result = (ResultSrc == 2'b00) ? (alu_result) :
                 (ResultSrc == 2'b01) ? (RD) :
                 (ResultSrc == 2'b10) ? (PCPlus4):
                 32'd0;
+    
+assign PC_out         = PC;
+assign alu_result_out = alu_result;
+assign write_data_out = RD2;
+assign MemWrite_out   = MemWrite;
 
 endmodule
 
